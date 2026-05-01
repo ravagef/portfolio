@@ -1,3 +1,5 @@
+'use client';
+
 import { motion } from 'framer-motion';
 import OutlineHeading from '@/components/OutlineHeading';
 
@@ -10,7 +12,7 @@ export default function SimpleList({ id, heading, items }: { id: string; heading
       <div className="mt-6 grid gap-5">
         {items.map((it, i) => (
           <motion.a
-            key={i}
+            key={it.title}
             href={it.href}
             className="block glass rounded-lg p-6 hover:bg-white/10 transition"
             initial={{ opacity: 0, y: 12 }}

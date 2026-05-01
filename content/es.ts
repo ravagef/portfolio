@@ -19,6 +19,36 @@ export const experience = [
     tools: ['laravel', 'tailwind', 'figma'],
     outcomes: ['Más leads capturados', 'Mejor gobernanza de contenido']
   },
+  {
+    slug: 'sanomango',
+    title: 'Desarrollador Full-Stack · SANOMANGO',
+    subtitle: '2026 · Guanajuato, México',
+    details: 'Construí una plataforma completa de pedidos en línea para un restaurante en Acámbaro, Guanajuato. Diseñé el sistema de menú con categorías dinámicas y productos altamente personalizables (sándwiches, smoothies, ensaladas y más). Integré Stripe para pagos con tarjeta y soporte para transferencias bancarias con manejo de webhooks. Desarrollé una interfaz para el personal, modo kiosco para pedidos en tienda, programa de lealtad con puntos canjeables y un panel de administración completo. Configuré políticas RLS en Supabase y cron jobs en Vercel para limpieza automatizada de pedidos.',
+    languages: ['typescript'],
+    tools: ['nextjs', 'react', 'tailwind'],
+    outcomes: ['Flujo de pedidos completo con pagos Stripe', 'Interfaces de admin, kiosco y personal', 'Programa de lealtad con canje de puntos'],
+    link: 'https://www.sanomango.com'
+  },
+  {
+    slug: 'smibeltran',
+    title: 'Desarrollador Full-Stack · SMI BELTRÁN',
+    subtitle: '2026 · Guanajuato, México',
+    details: 'Diseñé y desarrollé un sitio web de marketing bilingüe (español/inglés) para una empresa metalmecánica industrial con más de 50 años de experiencia. Mostré servicios como maquinado de precisión, fabricación de engranes y proyectos de gran formato. Implementé SEO completo: sitemap XML, robots.txt, esquema JSON-LD de negocio local, imágenes Open Graph y URLs canónicas. Integré Formspree para manejo de formularios de contacto sin servidor.',
+    languages: ['typescript'],
+    tools: ['nextjs', 'react', 'tailwind'],
+    outcomes: ['Sitio bilingüe con i18n personalizado', 'SEO optimizado con datos estructurados', 'Desplegado y en vivo en Vercel'],
+    link: 'https://smibeltran.com'
+  },
+  {
+    slug: 'semillas-la-central',
+    title: 'Desarrollador Full-Stack · SEMILLAS LA CENTRAL',
+    subtitle: '2026 · Guanajuato, México',
+    details: 'Desarrollé una plataforma de e-commerce completa para un distribuidor mayorista de alimentos a granel en la Central de Abasto de la Ciudad de México, empresa con historia desde 1985. Construí un catálogo de productos en 6 categorías con búsqueda avanzada y filtros. Implementé un carrito con estado persistente y un flujo de solicitud de cotización como punto central de conversión del negocio. Creé un panel de administración para gestionar categorías, productos, colecciones y solicitudes entrantes. Integré Supabase para autenticación y base de datos, Cloudinary para optimización de imágenes y Vercel Analytics.',
+    languages: ['typescript'],
+    tools: ['nextjs', 'react', 'tailwind'],
+    outcomes: ['Catálogo e-commerce con flujo de cotización', 'Panel admin para gestión completa de contenido', 'Integración de Supabase + Cloudinary + Vercel'],
+    link: 'https://semillaslacentral.com'
+  },
 ];
 
 export const projects = [

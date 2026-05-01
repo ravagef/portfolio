@@ -19,6 +19,36 @@ export const experience = [
     tools: ['laravel', 'tailwind', 'figma'],
     outcomes: ['Increased lead captures', 'Stronger content governance']
   },
+  {
+    slug: 'sanomango',
+    title: 'Full-Stack Developer · SANOMANGO',
+    subtitle: '2026 · Guanajuato, México',
+    details: 'Built a complete food ordering platform for a restaurant in Acámbaro, Guanajuato. Designed the full menu system with dynamic categories, subcategories, and highly customizable products (sandwiches, smoothies, salads, and more). Integrated Stripe for card payments with webhook handling and bank-transfer support. Built a staff-facing order management interface, an in-store kiosk mode, a customer loyalty/rewards program, and a full admin dashboard. Configured Supabase RLS policies and Vercel cron jobs for automated order cleanup.',
+    languages: ['typescript'],
+    tools: ['nextjs', 'react', 'tailwind'],
+    outcomes: ['End-to-end ordering flow with Stripe payments', 'Admin + kiosk + staff interfaces', 'Loyalty program with point redemption'],
+    link: 'https://www.sanomango.com'
+  },
+  {
+    slug: 'smibeltran',
+    title: 'Full-Stack Developer · SMI BELTRÁN',
+    subtitle: '2026 · Guanajuato, México',
+    details: 'Designed and built a bilingual (Spanish/English) marketing website for a 50-year-old industrial metalworking company. Showcased services including precision machining, gear manufacturing, and large-format fabrication. Implemented SEO best practices: XML sitemap, robots.txt, JSON-LD local business schema, Open Graph images, and canonical URLs. Integrated Formspree for serverless contact form handling.',
+    languages: ['typescript'],
+    tools: ['nextjs', 'react', 'tailwind'],
+    outcomes: ['Bilingual site with custom i18n', 'SEO-optimized with structured data', 'Deployed and live on Vercel'],
+    link: 'https://smibeltran.com'
+  },
+  {
+    slug: 'semillas-la-central',
+    title: 'Full-Stack Developer · SEMILLAS LA CENTRAL',
+    subtitle: '2026 · Guanajuato, México',
+    details: 'Developed a full e-commerce platform for a bulk food distributor based in Mexico City\'s Central de Abasto, operating since 1985. Built a product catalog across 6 categories with advanced search and filtering. Implemented a cart system with persistent state and a quote-request flow as the core business conversion point. Built an admin dashboard for managing categories, products, collections, and incoming quote requests. Integrated Supabase for auth and database, Cloudinary for image optimization, and Vercel Analytics.',
+    languages: ['typescript'],
+    tools: ['nextjs', 'react', 'tailwind'],
+    outcomes: ['Full e-commerce catalog with quote-request flow', 'Admin dashboard for full content management', 'Supabase + Cloudinary + Vercel integration'],
+    link: 'https://semillaslacentral.com'
+  },
 ];
 
 export const projects = [

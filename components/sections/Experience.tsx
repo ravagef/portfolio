@@ -16,6 +16,7 @@ type ExperienceItem = {
   languages?: string[];
   tools?: string[];
   outcomes?: string[];
+  link?: string;
 };
 
 function ExperienceModal({ item, isOpen, onClose }: { item: ExperienceItem | null; isOpen: boolean; onClose: () => void }) {
@@ -62,14 +63,14 @@ function ExperienceModal({ item, isOpen, onClose }: { item: ExperienceItem | nul
                 {item.role && (<div><div className="text-sm text-muted">{t('role')}</div><p className="text-base md:text-lg">{item.role}</p></div>)}
                 {(item.languages?.length || item.tools?.length) ? (
                   <div className="flex flex-wrap gap-3">
-                    {item.languages?.map((key, i) => (
-                      <span key={`lang-${i}`} className="px-3 py-1.5 rounded bg-white/5 border border-white/10 text-sm flex items-center gap-2">
+                    {item.languages?.map((key) => (
+                      <span key={`lang-${key}`} className="px-3 py-1.5 rounded bg-white/5 border border-white/10 text-sm flex items-center gap-2">
                         <img src={`/logos/${key}.svg`} alt={key} className="h-5 w-5" />
                         {key}
                       </span>
                     ))}
-                    {item.tools?.map((key, i) => (
-                      <span key={`tool-${i}`} className="px-3 py-1.5 rounded bg-white/5 border border-white/10 text-sm flex items-center gap-2">
+                    {item.tools?.map((key) => (
+                      <span key={`tool-${key}`} className="px-3 py-1.5 rounded bg-white/5 border border-white/10 text-sm flex items-center gap-2">
                         <img src={`/logos/${key}.svg`} alt={key} className="h-5 w-5" />
                         {key}
                       </span>
@@ -78,9 +79,19 @@ function ExperienceModal({ item, isOpen, onClose }: { item: ExperienceItem | nul
                 ) : null}
                 {item.outcomes?.length ? (
                   <ul className="list-disc pl-6 text-base text-muted">
-                    {item.outcomes.map((o, i) => (<li key={i}>{o}</li>))}
+                    {item.outcomes.map((o) => (<li key={o}>{o}</li>))}
                   </ul>
                 ) : null}
+                {item.link && (
+                  <a
+                    href={item.link}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="inline-flex items-center gap-2 mt-2 px-4 py-2 rounded bg-white/10 border border-white/15 text-sm hover:bg-white/20 transition w-fit"
+                  >
+                    {item.link.replace(/^https?:\/\//, '')} ↗
+                  </a>
+                )}
               </div>
             </div>
           </motion.div>
@@ -101,7 +112,7 @@ export default function Experience({ items }: { items: ExperienceItem[] }) {
         <div className="mt-6 grid gap-4">
           {items.map((it, i) => (
             <motion.button
-              key={i}
+              key={it.slug}
               onClick={() => { setSelected(it); setIsOpen(true); }}
               className="block glass rounded p-4 hover:bg-white/10 transition text-left w-full"
               initial={{ opacity: 0, y: 12 }}

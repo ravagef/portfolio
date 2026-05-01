@@ -25,7 +25,7 @@ export default function Projects({ projects }: { projects: Project[] }) {
         <div className="mt-6 grid gap-5">
           {projects.map((it, i) => (
             <motion.button
-              key={i}
+              key={it.slug}
               onClick={() => {
                 setSelected(it);
                 setIsOpen(true);

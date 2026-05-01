@@ -1,5 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-  <path fill="#41b883" d="M12 3 2 3l10 18L22 3h-5l-5 9-5-9z"/>
-  <path fill="#35495e" d="M17 3h-3l-2 3-2-3H7l5 9 5-9z"/>
-</svg>
-
+<svg fill="#4FC08D" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Vue.js</title><path d="M24,1.61H14.06L12,5.16,9.94,1.61H0L12,22.39ZM12,14.08,5.16,2.23H9.59L12,6.41l2.41-4.18h4.43Z"/></svg>
